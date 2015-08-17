@@ -1,4 +1,4 @@
-Welcome to the advcppproject wiki!
+Welcome to the [[advcppproject|home]] wiki!
 ```sequence
 Alice->Bob: Hello Bob, how are you?
 Note right of Bob: Bob thinks
